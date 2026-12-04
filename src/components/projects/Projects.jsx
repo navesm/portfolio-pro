@@ -14,20 +14,20 @@ import aiFinanceImage from '../../ai-finance-shot.png';
 
 const Projects = () => {
   const fullStackProjects = [ 
-    {
-      title: 'Travlr Express',
-      description: 'A full-stack travel booking customer-facing app built with JavaScript, Node.js, Express, and MongoDB, featuring dynamic itineraries on the Travel page pulled from a MongoDB Atlas database. Admin dashboard SPA built with Angular to follow.',
-      link: 'https://mean-travlr.onrender.com/',
-      imageUrl: travlrImage,
-      bgColor: '#1e293b',
-      tags: ['JavaScript', 'Node.js', 'Express', 'MongoDB']
-    },
-    {
-      title: 'Travlr Admin Dashboard',
-      description: 'The Angular SPA admin dashboard for Travlr Express, featuring trips management, with a live MongoDB Atlas database and demo. Be careful when toying with it, please! Currently being tested for production and operationalization.',
-      bgColor: '#1e293b',
-      tags: ['Angular', 'Node.js', 'Express', 'MongoDB']
-    },
+    // {
+    //   title: 'Travlr Express',
+    //   description: 'A full-stack travel booking customer-facing app built with JavaScript, Node.js, Express, and MongoDB, featuring dynamic itineraries on the Travel page pulled from a MongoDB Atlas database. Admin dashboard SPA built with Angular to follow.',
+    //   link: 'https://mean-travlr.onrender.com/',
+    //   imageUrl: travlrImage,
+    //   bgColor: '#1e293b',
+    //   tags: ['JavaScript', 'Node.js', 'Express', 'MongoDB']
+    // },
+    // {
+    //   title: 'Travlr Admin Dashboard',
+    //   description: 'The Angular SPA admin dashboard for Travlr Express, featuring trips management, with a live MongoDB Atlas database and demo. Be careful when toying with it, please! Currently being tested for production and operationalization.',
+    //   bgColor: '#1e293b',
+    //   tags: ['Angular', 'Node.js', 'Express', 'MongoDB']
+    // },
     {
       title: 'Focus Fit',
       description: 'A full-stack productivity platform built with React and Supabase, featuring authorization and user management.',
@@ -36,14 +36,14 @@ const Projects = () => {
       imageUrl: focusFitImage,
       tags: ['React', 'Supabase', 'Auth', 'UX']
     },
-    {
-      title: 'Pong',
-      description: 'A polished browser-based recreation of Pong built with HTML, CSS, and vanilla JavaScript.',
-      link: 'https://pong-ppc6.onrender.com/',
-      bgColor: '#1d4ed8',
-      imageUrl: pongImage,
-      tags: ['JavaScript', 'Canvas', 'Game Logic']
-    },
+    // {
+    //   title: 'Pong',
+    //   description: 'A polished browser-based recreation of Pong built with HTML, CSS, and vanilla JavaScript.',
+    //   link: 'https://pong-ppc6.onrender.com/',
+    //   bgColor: '#1d4ed8',
+    //   imageUrl: pongImage,
+    //   tags: ['JavaScript', 'Canvas', 'Game Logic']
+    // },
     // {
     //   title: 'Maze Pathfinder',
     //   description: 'A visual maze generator and solver that demonstrates BFS and DFS in a clean React experience.',

@@ -7,18 +7,22 @@ function About() {
       <p className="section-label">About</p>
       <h2>I bring a systems mindset to software, data, and AI.</h2>
       <p>
-        I’m a driven software engineering professional with a systems-oriented mindset and a strong foundation in full-stack development, cloud technologies, and applied AI. My background in high-pressure operations has sharpened my ability to deliver reliable solutions under tight constraints while maintaining clear communication and cross-functional collaboration.
+        I like building software that actually works under real constraints. I’m interested in software engineering, applied AI, and product thinking.
       </p>
       <p>
-        I’m currently completing a B.S. in Computer Science (Software Engineering concentration) with a minor in Applied Mathematics at Southern New Hampshire University, where I maintain a 3.89 GPA and expect to graduate in Winter 2026.
+        I’m currently completing a B.S. in Computer Science (Software Engineering concentration) with a minor in Applied Mathematics at Southern New Hampshire University, where I maintain a 3.85 GPA and expect to graduate in February 2027.
       </p>
       <p>
-        My technical experience includes building production-grade full-stack applications, designing APIs and integrations, and developing intelligent systems using modern tools and cloud platforms. I’m particularly passionate about creating dependable software that solves real business problems by connecting strong user experiences with robust backend architecture and intelligent automation.
+        Most of my background is in high-volume operations—warehousing, order processing, and systems that have to stay accurate under pressure. That experience shapes how I approach software: I care about reliability, clear processes, and making things that don’t fall apart when people actually use them.
+      </p>
+      <p>
+        Right now I’m focused on full-stack development and applied projects. I enjoy connecting interfaces to solid backends, working with data, and figuring out how to automate or simplify real workflows
       </p>
       <ul className="about-highlights">
-        <li>Full-stack web development (React, Node.js, MEAN stack, modern APIs)</li>
+        <li>Full-stack web development (React, Python, Node.js, MEAN stack, modern APIs)</li>
         <li>ML and AI demos with Python, Streamlit, and Hugging Face concepts</li>
         <li>Software design, databases, testing, and system reliability</li>
+        <li>Practical data science and visualization</li>
       </ul>
     </div>
   );

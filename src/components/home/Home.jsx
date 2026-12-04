@@ -12,17 +12,16 @@ function Home() {
         <ReactTyped
           className="typed-text"
           strings={[
-            'Software Systems Engineer',
             'Full-Stack Developer',
             'AI/ML Builder',
             'Problem Solver'
           ]}
           typeSpeed={45}
-          backSpeed={55}
+          backSpeed={60}
           loop
         />
         <p className="hero-summary">
-          I build reliable web applications, practical AI workflows, and thoughtful software systems with a strong foundation in mathematics, testing, and user experience.
+          I build reliable web applications, practical AI workflows, and thoughtful software systems with a strong foundation in mathematics, SDLC, and user experience.
         </p>
         <div className="hero-actions">
           <a href="#projects" className="primary-link">View projects</a>
@@ -31,7 +30,7 @@ function Home() {
       </div>
       <div className="hero-visual">
         <img src={profileImage} alt="Steven Nave" className="profile-image" />
-        <div className="hero-badge">BS Computer Science • Applied Math • 3.89 GPA</div>
+        <div className="hero-badge">BS Computer Science • Applied Math • 3.85 GPA</div>
       </div>
     </section>
   );
