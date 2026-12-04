@@ -117,7 +117,7 @@ const Projects = () => {
       title: 'Heart Disease Classification',
       description: 'A machine learning model that predicts the likelihood of heart disease based on patient data.',
       bgColor: '#a31306',
-      link: 'https://github.com/navesm/heart-disease-classification/blob/main/heart_disease_classification.ipynb',
+      link: 'https://github.com/navesm/heart-disease-classification/blob/master/end-to-end-heart-disease-classification.ipynb',
       imageUrl: heartDiseaseImage,
       tags: ['Python', 'Scikit-learn', 'Data Analysis']
     }
